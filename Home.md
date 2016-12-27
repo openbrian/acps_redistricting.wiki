@@ -16,6 +16,10 @@ For each intersection and dead end in Alexandria map the fastest route to Charle
 
 [[https://github.com/openbrian/acps_redistricting/blob/master/papers/path_to_958_by_cost.png|alt=Fastest Path to Charles Barrett Elementary School]]
 
+Find the shortest path to the nearest school.
+
+[[https://github.com/openbrian/acps_redistricting/blob/master/papers/all_districts_shortest_path.png|alt=Fastest Path to nearest school]]
+
 I'll do this for all elementary schools to generate each student's school preference list.  Then I'll attempt to solve the Assignment problem, perhaps using the [[https://en.wikipedia.org/wiki/Hungarian_algorithm|https://en.wikipedia.org/wiki/Hungarian_algorithm]].
 
 
