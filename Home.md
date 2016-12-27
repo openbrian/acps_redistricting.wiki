@@ -16,7 +16,7 @@ For each intersection and dead end in Alexandria map the fastest route to Charle
 
 [[https://github.com/openbrian/acps_redistricting/blob/master/papers/path_to_958_by_cost.png|alt=Fastest Path to Charles Barrett Elementary School]]
 
-Find the shortest path to the nearest school.
+Find the shortest path to the nearest school.  Some of these points are middle and high schools.  I'll fix soon.
 
 [[https://github.com/openbrian/acps_redistricting/blob/master/papers/all_districts_shortest_path.png|alt=Fastest Path to nearest school]]
 
